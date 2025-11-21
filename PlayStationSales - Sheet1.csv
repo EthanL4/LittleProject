@@ -1,0 +1,200 @@
+Game,Console,Name,Publisher,Developer,Total Shipped,Total Sales,NA Sales,PAL Sales,Japan Sales,Other Sales,Release Date,Last Update,rating,ratings_count,metacritic,genres,platforms
+PS3_Grand Theft Auto V,PS3,Grand Theft Auto V,Rockstar Games,Rockstar North,0,20320000,6370000,9850000,990000,3120000,2013-09-17,,4.47,7225,92,Action,"PC, PlayStation 5, Xbox One, PlayStation 4, Xbox Series S/X, Xbox 360, PlayStation 3"
+PS4_Grand Theft Auto V,PS4,Grand Theft Auto V,Rockstar Games,Rockstar North,0,19390000,6060000,9710000,600000,3020000,2014-11-18,2018-01-03,4.47,7225,92,Action,"PC, PlayStation 5, Xbox One, PlayStation 4, Xbox Series S/X, Xbox 360, PlayStation 3"
+PS4_Call of Duty: Black Ops 3,PS4,Call of Duty: Black Ops 3,Activision,Treyarch,0,15090000,6180000,6050000,410000,2440000,2015-11-06,2018-01-14,,,,,
+PS4_Red Dead Redemption 2,PS4,Red Dead Redemption 2,Rockstar Games,Rockstar Games,0,13940000,5260000,6210000,210000,2260000,2018-10-26,2018-11-02,4.59,5357,96,Action,"PC, Xbox One, PlayStation 4"
+PS3_Call of Duty: Black Ops II,PS3,Call of Duty: Black Ops II,Activision,Treyarch,0,13800000,4990000,5880000,650000,2280000,2012-11-13,,3.96,1417,74,"Shooter, Action","PC, Xbox One, Xbox 360, PlayStation 3, Wii U"
+PS4_Call of Duty: WWII,PS4,Call of Duty: WWII,Activision,Sledgehammer Games,0,13400000,4670000,6210000,400000,2120000,2017-11-03,2017-12-31,3.54,1171,77,"Shooter, Action","PC, Xbox One, PlayStation 4"
+PS3_Call of Duty: Modern Warfare 3,PS3,Call of Duty: Modern Warfare 3,Activision,Infinity Ward,0,13350000,5540000,5780000,490000,1540000,2011-11-08,,3.78,1627,85,"Shooter, Action","PC, Xbox One, iOS, macOS, Xbox 360, PlayStation 3, Wii"
+PS3_Call of Duty: Black Ops,PS3,Call of Duty: Black Ops,Activision,Treyarch,0,12670000,6010000,4400000,480000,1780000,2010-11-09,,4.05,1846,81,"Shooter, Action","PC, Xbox One, iOS, Nintendo DS, macOS, Xbox 360, PlayStation 3, Wii"
+PS4_FIFA 18,PS4,FIFA 18,EA Sports,EA Vancouver,0,11800000,1270000,8640000,150000,1730000,2017-09-29,2018-04-02,3.36,700,79,Sports,"PC, Xbox One, PlayStation 4, Nintendo Switch, Xbox 360"
+PS4_FIFA 17,PS4,FIFA 17,Electronic Arts,EA Canada,0,10940000,1260000,7950000,120000,1610000,2016-09-27,2018-03-28,3.31,588,85,Sports,"PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_Call of Duty: Modern Warfare 2,PS3,Call of Duty: Modern Warfare 2,Activision,Infinity Ward,0,10610000,4990000,3660000,380000,1590000,2009-11-10,,4.27,2049,86,Shooter,"PC, Xbox One, macOS, Xbox 360, PlayStation 3"
+PS3_Grand Theft Auto IV,PS3,Grand Theft Auto IV,Rockstar Games,Rockstar North,0,10570000,4790000,3730000,440000,1620000,2008-04-29,,4.26,3068,95,Action,"PC, Xbox One, Xbox 360, PlayStation 3"
+PS4_Uncharted 4: A Thief's End,PS4,Uncharted 4: A Thief's End,Sony Interactive Entertainment,Naughty Dog,18650000,10330000,4490000,3930000,210000,1700000,2016-05-10,2018-09-23,,,,,
+PS3_Call of Duty: Ghosts,PS3,Call of Duty: Ghosts,Activision,Infinity Ward,0,10130000,4110000,4010000,390000,1620000,2013-11-05,,3.15,842,68,"Shooter, Action","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3, Wii U"
+PS4_Call of Duty: Black Ops IIII,PS4,Call of Duty: Black Ops IIII,Activision,Treyarch,0,9320000,4050000,3280000,500000,1490000,2018-10-12,2018-11-07,,,,,
+PS4_FIFA 19,PS4,FIFA 19,Electronic Arts,EA Sports,0,9150000,840000,6870000,100000,1340000,2018-09-28,2018-09-12,3.31,650,80,"Simulation, Sports","PC, Xbox One, PlayStation 4, Nintendo Switch, Xbox 360, PlayStation 3"
+PS4_Marvel's Spider-Man,PS4,Marvel's Spider-Man,Sony Interactive Entertainment,Insomniac Games,22690000,8760000,3640000,3390000,320000,1410000,2018-09-07,2018-09-26,4.45,3652,87,Action,"PC, PlayStation 5, PlayStation 4"
+PS4_Call of Duty: Infinite Warfare,PS4,Call of Duty: Infinite Warfare,Activision,Infinity Ward,0,8480000,3110000,3830000,190000,1360000,2016-11-04,2018-01-14,3.58,627,73,"Shooter, Action","PC, Xbox One, PlayStation 4"
+PS4_Fallout 4,PS4,Fallout 4,Bethesda Softworks,Bethesda Game Studios,0,8480000,2910000,3970000,270000,1340000,2015-11-10,2018-03-24,3.81,3385,84,"Action, RPG","PC, PlayStation 5, Xbox One, PlayStation 4"
+PS4_FIFA 16,PS4,FIFA 16,EA Sports,EA Canada,0,8220000,1150000,5770000,70000,1230000,2015-09-22,2018-04-01,,,,,
+PS4_Star Wars Battlefront (2015),PS4,Star Wars Battlefront (2015),Electronic Arts,EA DICE,0,8030000,3310000,3190000,230000,1300000,2015-11-17,2018-03-24,,,,,
+PS3_FIFA 13,PS3,FIFA 13,EA Sports,EA Canada,0,8010000,1070000,5130000,130000,1680000,2012-09-25,,3.75,166,78,Sports,"PC, iOS, Xbox 360, PlayStation 3, PlayStation 2, Wii U"
+PS4_Call of Duty: Advanced Warfare,PS4,Call of Duty: Advanced Warfare,Activision,Sledgehammer Games,0,7530000,2840000,3340000,140000,1220000,2014-11-04,2018-01-04,3.47,862,78,"Shooter, Action","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS4_Battlefield 1,PS4,Battlefield 1,Electronic Arts,EA DICE,0,7260000,2200000,3650000,290000,1120000,2016-10-21,2018-03-24,3.84,1960,88,"Shooter, Action","PC, Xbox One, PlayStation 4"
+PS3_Battlefield 3,PS3,Battlefield 3,Electronic Arts,Dice,0,7210000,2860000,2940000,350000,1070000,2011-10-25,,4.07,1356,86,"Shooter, Action","PC, Xbox One, Xbox 360, PlayStation 3"
+PS4_The Last of Us Remastered,PS4,The Last of Us Remastered,Sony Computer Entertainment,Naughty Dog,18630000,6770000,2700000,2860000,110000,1100000,2014-07-29,2018-09-24,4.69,2842,95,"Adventure, Action",PlayStation 4
+PS3_Uncharted 2: Among Thieves,PS3,Uncharted 2: Among Thieves,Sony Computer Entertainment,Naughty Dog,0,6740000,3280000,2220000,210000,1020000,2009-10-13,,4.39,1775,96,"Shooter, Action","PlayStation 4, PlayStation 3"
+PS3_Call of Duty 4: Modern Warfare,PS3,Call of Duty 4: Modern Warfare,Activision,Infinity Ward,0,6720000,3130000,2270000,280000,1040000,2007-11-05,,4.39,1813,92,"Shooter, Action","PC, Xbox One, PlayStation 4, Nintendo DS, macOS, Xbox 360, PlayStation 3, Wii"
+PS3_FIFA Soccer 12,PS3,FIFA Soccer 12,EA Sports,EA Canada,0,6650000,840000,4330000,110000,1370000,2011-09-27,,,,,,
+PS3_FIFA 14,PS3,FIFA 14,EA Sports,EA Canada,0,6610000,790000,4770000,70000,980000,2013-09-24,,3.43,458,86,Sports,"PC, PlayStation 4, Xbox One, Nintendo Switch, iOS, Android, Nintendo 3DS, Xbox 360, PlayStation 3, PlayStation 2, PS Vita, PSP, Wii"
+PS3_Red Dead Redemption,PS3,Red Dead Redemption,Rockstar Games,Rockstar San Diego,0,6570000,2820000,2580000,170000,1000000,2011-10-11,,4.42,2158,95,"Shooter, Action","PC, Xbox One, PlayStation 4, Nintendo Switch, Xbox 360, PlayStation 3"
+PS3_Assassin's Creed III,PS3,Assassin's Creed III,Ubisoft,Ubisoft Montreal,0,6500000,2650000,2610000,160000,1080000,2012-10-30,,,,,,
+PS3_The Elder Scrolls V: Skyrim,PS3,The Elder Scrolls V: Skyrim,Bethesda Softworks,Bethesda Game Studios,0,6490000,2570000,2680000,250000,990000,2011-11-11,,4.42,4834,94,"Action, RPG","PC, PlayStation 5, Xbox One, PlayStation 4, Xbox Series S/X, Nintendo Switch, Xbox 360, PlayStation 3"
+PS4_Minecraft,PS4,Minecraft,Sony Computer Entertainment,Mojang,0,6330000,1890000,3130000,350000,960000,2014-10-07,2018-09-14,4.43,3056,83,"Action, Arcade, Simulation, Indie, Massively Multiplayer","PC, Xbox One, PlayStation 4, Nintendo Switch, iOS, Android, Nintendo 3DS, macOS, Linux, Xbox 360, PlayStation 3, PS Vita, Wii U"
+PS4_FIFA 15,PS4,FIFA 15,EA Sports,EA Canada,0,6320000,830000,4490000,50000,940000,2014-09-23,2018-03-23,3.37,509,82,Sports,"PC, PlayStation 4, Xbox One, Nintendo 3DS, Xbox 360, PlayStation 3, PS Vita"
+PS4_God of War (2018),PS4,God of War (2018),Sony Interactive Entertainment,SIE Santa Monica Studio,21020000,6150000,2830000,2170000,130000,1020000,2018-04-20,2022-05-26,4.55,5051,94,Action,"PC, PlayStation 4"
+PS3_Minecraft,PS3,Minecraft,Sony Computer Entertainment America,Mojang,0,6050000,2210000,2860000,0,990000,2014-05-16,,4.43,3056,83,"Action, Arcade, Simulation, Indie, Massively Multiplayer","PC, Xbox One, PlayStation 4, Nintendo Switch, iOS, Android, Nintendo 3DS, macOS, Linux, Xbox 360, PlayStation 3, PS Vita, Wii U"
+PS4_Horizon: Zero Dawn,PS4,Horizon: Zero Dawn,Sony Interactive Entertainment,Guerrilla Games,19300000,5820000,2200000,2430000,280000,920000,2017-02-28,2020-09-24,,,,,
+PS4_Destiny,PS4,Destiny,Activision,Bungie,0,5760000,2530000,2130000,160000,940000,2014-09-09,2018-01-12,3.69,1062,76,"Shooter, Action","Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS4_Uncharted: The Nathan Drake Collection,PS4,Uncharted: The Nathan Drake Collection,Sony Computer Entertainment,Bluepoint Games,9980000,5700000,2550000,2110000,100000,940000,2015-10-07,,,,,,
+PS3_Assassin's Creed II,PS3,Assassin's Creed II,Ubisoft,Ubisoft Montreal,0,5570000,2540000,1950000,210000,860000,2009-11-17,,4.42,2918,89,Action,"PC, Xbox One, PlayStation 4, macOS, Xbox 360, PlayStation 3"
+PS3_Batman: Arkham City,PS3,Batman: Arkham City,Warner Bros. Interactive,Rocksteady Studios,0,5540000,2720000,1890000,110000,820000,2011-10-18,,4.41,2150,94,Action,"PC, Xbox One, PlayStation 4, Nintendo Switch, macOS, Xbox 360, PlayStation 3"
+PS3_Call of Duty: World at War,PS3,Call of Duty: World at War,Activision,Treyarch,0,5430000,2750000,1840000,0,840000,2008-11-10,,3.95,1192,83,Shooter,"PC, Xbox One, Nintendo DS, Xbox 360, PlayStation 3, Wii"
+PS4_The Witcher 3: Wild Hunt,PS4,The Witcher 3: Wild Hunt,Warner Bros. Interactive Entertainment,CD Projekt Red Studio,12400000,5390000,1480000,2820000,280000,810000,2015-05-19,2018-05-04,4.64,7037,92,"Action, RPG","PC, PlayStation 5, Xbox One, PlayStation 4, Xbox Series S/X, Nintendo Switch, macOS"
+PS3_Final Fantasy XIII,PS3,Final Fantasy XIII,Square Enix,Square Enix,0,5350000,1750000,1230000,1870000,510000,2010-03-09,,3.46,686,77,RPG,"PC, Xbox One, Xbox 360, PlayStation 3"
+PS3_Resident Evil 5,PS3,Resident Evil 5,Capcom,Capcom,0,5100000,1960000,1420000,1080000,640000,2009-03-13,,3.82,1619,86,"Shooter, Action","PC, Xbox One, PlayStation 4, Nintendo Switch, Xbox 360, PlayStation 3"
+PS3_FIFA Soccer 11,PS3,FIFA Soccer 11,EA Sports,EA Canada,0,5080000,610000,3280000,60000,1120000,2010-09-28,,,,,,
+PS4_Final Fantasy XV,PS4,Final Fantasy XV,Square Enix,Square Enix,0,5070000,1810000,1530000,1050000,680000,2016-11-29,2018-05-04,3.87,1420,82,RPG,"PC, Xbox One, PlayStation 4"
+PS3_Uncharted: Drake's Fortune,PS3,Uncharted: Drake's Fortune,Sony Computer Entertainment,Naughty Dog,0,4970000,2320000,1730000,120000,800000,2007-11-16,,4.03,1465,88,"Shooter, Action","PlayStation 4, PlayStation 3"
+PS4_Crash Bandicoot N. Sane Trilogy,PS4,Crash Bandicoot N. Sane Trilogy,Activision,Vicarious Visions,0,4830000,1090000,2920000,70000,740000,2017-06-30,2018-09-23,4.13,638,81,"Platformer, Action","PC, Xbox One, PlayStation 4, Nintendo Switch"
+PS3_Assassin's Creed,PS3,Assassin's Creed,Ubisoft,Ubisoft Montreal,0,4830000,1910000,2010000,90000,820000,2007-11-13,,3.92,1990,80,Action,"PC, Xbox One, Xbox 360, PlayStation 3"
+PS4_Monster Hunter: World,PS4,Monster Hunter: World,Capcom,Capcom,4000000,4670000,1030000,1060000,2170000,420000,2018-01-26,2018-01-30,4.01,1621,89,"Adventure, Action, RPG","PC, Xbox One, PlayStation 4"
+PS3_FIFA 15,PS3,FIFA 15,EA Sports,EA Canada,0,4560000,590000,3250000,40000,680000,2014-09-23,,3.37,509,82,Sports,"PC, PlayStation 4, Xbox One, Nintendo 3DS, Xbox 360, PlayStation 3, PS Vita"
+PS4_Overwatch,PS4,Overwatch,Blizzard Entertainment,Blizzard Entertainment,0,4540000,1840000,1800000,170000,730000,2016-05-24,2018-03-24,4.13,1134,91,"Casual, Shooter, Massively Multiplayer, Action","PC, Xbox One, PlayStation 4, Nintendo Switch"
+PS4_Star Wars Battlefront II (2017),PS4,Star Wars Battlefront II (2017),Electronic Arts,EA DICE,0,4530000,1700000,1990000,120000,730000,2017-11-17,2017-12-29,,,,,
+PS4_Tom Clancy's The Division,PS4,Tom Clancy's The Division,Ubisoft,Massive Entertainment,0,4370000,1490000,2040000,160000,690000,2016-03-08,2018-05-04,,,,,
+PS4_Tom Clancy's Rainbow Six: Siege,PS4,Tom Clancy's Rainbow Six: Siege,Ubisoft,Ubisoft Montreal,0,4360000,1290000,2060000,360000,640000,2015-12-01,2024-02-02,,,,,
+PS4_Watch Dogs,PS4,Watch Dogs,Ubisoft,Ubisoft Montreal,0,4320000,1400000,2130000,110000,680000,2014-05-27,2018-03-15,3.6,2193,77,"Adventure, Action","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3, Wii U"
+PS3_Batman: Arkham Asylum,PS3,Batman: Arkham Asylum,Eidos Interactive,Rocksteady Studios,0,4280000,2260000,1330000,70000,630000,2009-08-25,,4.4,2304,91,Action,"PC, Xbox One, PlayStation 4, Nintendo Switch, macOS, Xbox 360, PlayStation 3"
+PS3_Call of Duty: Advanced Warfare,PS3,Call of Duty: Advanced Warfare,Activision,High Moon Studios,0,4270000,1590000,1810000,200000,670000,2014-11-04,,3.47,862,78,"Shooter, Action","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_Assassin's Creed: Revelations,PS3,Assassin's Creed: Revelations,Ubisoft,Ubisoft Montreal,0,4230000,1410000,2030000,100000,690000,2011-11-15,,,,,,
+PS3_Street Fighter IV,PS3,Street Fighter IV,Capcom,Capcom / Dimps Corporation,0,4190000,2040000,1050000,590000,520000,2009-02-17,,3.79,213,91,"Arcade, Action, Fighting","PC, Xbox One, iOS, Xbox 360, PlayStation 3"
+PS4_Call of Duty: Ghosts,PS4,Call of Duty: Ghosts,Activision,Infinity Ward,0,4170000,1790000,1640000,50000,690000,2013-11-15,2018-03-21,3.15,842,68,"Shooter, Action","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3, Wii U"
+PS4_Assassin's Creed: Unity,PS4,Assassin's Creed: Unity,Ubisoft,Ubisoft Montreal,0,4140000,1250000,2160000,90000,650000,2014-11-11,2018-05-04,,,,,
+PS4_Destiny 2,PS4,Destiny 2,Activision,Bungie,0,4140000,1920000,1440000,100000,690000,2017-09-06,2018-04-20,3.52,2653,82,"Shooter, Action","PC, PlayStation 5, Xbox One, PlayStation 4, Xbox Series S/X, Web"
+PS4_Batman: Arkham Knight,PS4,Batman: Arkham Knight,Warner Bros. Interactive,Rocksteady Studios,0,4110000,1650000,1680000,110000,660000,2015-06-23,2018-01-04,4.24,2653,81,Action,"PC, Xbox One, PlayStation 4, Nintendo Switch"
+PS4_Assassin's Creed Origins,PS4,Assassin's Creed Origins,Ubisoft,Ubisoft Montreal,0,4060000,1220000,2110000,110000,630000,2017-10-27,2018-01-10,3.97,2081,81,"Action, RPG","PC, Xbox One, PlayStation 4"
+PS4_Far Cry 4,PS4,Far Cry 4,Ubisoft,Ubisoft Montreal,0,4060000,1180000,2140000,110000,630000,2014-11-18,2018-01-23,3.82,1904,80,Shooter,"PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_Fallout 3,PS3,Fallout 3,Bethesda Softworks,Bethesda Game Studios,0,4000000,2180000,1150000,70000,610000,2008-10-28,,4.08,1923,91,"Shooter, RPG","PC, Xbox One, Xbox 360, PlayStation 3"
+PS4_NBA 2K16,PS4,NBA 2K16,2K Sports,Visual Concepts,0,3980000,2560000,660000,50000,710000,2015-09-29,2018-03-28,2.97,315,86,Sports,"PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS4_Far Cry 5,PS4,Far Cry 5,Ubisoft,Ubisoft,0,3950000,1440000,1730000,150000,620000,2018-03-27,2018-02-28,3.72,2138,80,"Shooter, Action","PC, Xbox One, PlayStation 4"
+PS4_Battlefield 4,PS4,Battlefield 4,Electronic Arts,EA DICE,0,3940000,1400000,1740000,190000,620000,2013-11-15,2018-01-09,3.95,1591,81,Shooter,"PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_Assassin's Creed IV: Black Flag,PS3,Assassin's Creed IV: Black Flag,Ubisoft,Ubisoft Montreal,0,3940000,1340000,1860000,130000,620000,2013-10-29,,,,,,
+PS3_Sports Champions,PS3,Sports Champions,Sony Computer Entertainment,SCE San Diego Studio,0,3880000,2150000,1130000,100000,500000,2010-09-17,,3.35,103,,"Casual, Arcade, Sports",PlayStation 3
+PS4_Gran Turismo Sport,PS4,Gran Turismo Sport,Sony Interactive Entertainment,Polyphony Digital,12980000,3770000,630000,2350000,240000,540000,2017-10-17,2018-01-13,3.92,556,75,Racing,PlayStation 4
+PS3_Battlefield 4,PS3,Battlefield 4,Electronic Arts,EA DICE,0,3640000,1310000,1500000,270000,550000,2013-10-29,,3.95,1591,81,Shooter,"PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_FIFA Soccer 10,PS3,FIFA Soccer 10,EA Sports,EA Canada,0,3630000,600000,2460000,50000,520000,2009-10-20,,,,,,
+PS4_Assassin's Creed Syndicate,PS4,Assassin's Creed Syndicate,Ubisoft,Ubisoft Quebec,0,3600000,900000,2060000,80000,550000,2015-10-23,2018-05-04,3.66,1506,74,Action,"PC, Xbox One, PlayStation 4"
+PS4_NBA 2K17,PS4,NBA 2K17,2K Sports,Visual Concepts,0,3520000,2280000,590000,30000,630000,2016-09-16,2018-03-28,3.33,133,90,"Action, Sports","PC, Xbox One, PlayStation 4, iOS, Xbox 360, PlayStation 3"
+PS4_Kingdom Hearts HD I.5 + II.5 ReMIX,PS4,Kingdom Hearts HD I.5 + II.5 ReMIX,Square Enix,Square Enix,3600000,3500000,1500000,1020000,460000,520000,2017-03-28,2018-01-10,,,,,
+PS4_Mortal Kombat X,PS4,Mortal Kombat X,Warner Bros. Interactive Entertainment,NetherRealm Studios,0,3490000,1940000,940000,0,610000,2015-04-14,2018-01-04,3.86,2103,76,"Action, Fighting","PC, Xbox One, PlayStation 4"
+PS3_LittleBigPlanet 2,PS3,LittleBigPlanet 2,Sony Computer Entertainment,Media Molecule,0,3430000,1830000,1070000,60000,470000,2011-01-18,,4.09,395,,"Arcade, Action",PlayStation 3
+PS4_FIFA 14,PS4,FIFA 14,EA Sports,EA Canada,0,3430000,620000,2180000,120000,510000,2013-11-15,2018-09-15,3.43,458,86,Sports,"PC, PlayStation 4, Xbox One, Nintendo Switch, iOS, Android, Nintendo 3DS, Xbox 360, PlayStation 3, PlayStation 2, PS Vita, PSP, Wii"
+PS4_The Elder Scrolls V: Skyrim Special Edition,PS4,The Elder Scrolls V: Skyrim Special Edition,Bethesda Softworks,Bethesda Softworks,0,3360000,1240000,1500000,80000,540000,2016-10-28,2018-04-01,4.45,1959,74,"Action, RPG","PC, Xbox One, PlayStation 4"
+PS4_Watch Dogs 2,PS4,Watch Dogs 2,Ubisoft,Ubisoft,0,3360000,980000,1740000,120000,520000,2016-11-15,,3.84,1752,79,"Adventure, Action","PC, Xbox One, PlayStation 4"
+PS4_NBA 2K18,PS4,NBA 2K18,2K Sports,Visual Concepts,0,3340000,2130000,570000,40000,590000,2017-09-19,2018-04-02,3.19,148,,"Action, Simulation, Sports","PC, Xbox One, PlayStation 4, Nintendo Switch, iOS, Android, Xbox 360"
+PS4_Resident Evil VII: Biohazard,PS4,Resident Evil VII: Biohazard,Capcom,Capcom,3830000,3310000,880000,1560000,410000,460000,2017-01-24,2018-11-06,,,,,
+PS4_Madden NFL 16,PS4,Madden NFL 16,EA Sports,EA Tiburon,0,3300000,2390000,310000,0,610000,2015-08-25,2018-03-31,2.94,64,84,Sports,"Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS4_Madden NFL 17,PS4,Madden NFL 17,EA Sports,EA Tiburon,0,3280000,2300000,370000,0,600000,2016-08-23,2018-04-01,3.01,68,82,Sports,"Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_Far Cry 3,PS3,Far Cry 3,Ubisoft,Ubisoft Montreal,0,3270000,880000,1790000,100000,500000,2012-12-04,,4.26,2945,88,"Shooter, Action","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_L.A. Noire,PS3,L.A. Noire,Rockstar Games,Team Bondi,0,3210000,1290000,1310000,120000,490000,2011-11-15,,4.16,2052,83,"Adventure, Action","PC, Xbox One, PlayStation 4, Nintendo Switch, Xbox 360, PlayStation 3"
+PS4_Middle-Earth: Shadow of Mordor,PS4,Middle-Earth: Shadow of Mordor,Warner Bros. Interactive Entertainment,Monolith Productions,2880000,3190000,1030000,1600000,50000,510000,2014-09-30,2018-05-04,3.91,2529,85,"Action, RPG","PC, PlayStation 4, Xbox One, macOS, Linux, Xbox 360, PlayStation 3"
+PS4_Assassin's Creed IV: Black Flag,PS4,Assassin's Creed IV: Black Flag,Ubisoft,Ubisoft Montreal,0,3190000,1070000,1550000,60000,510000,2013-11-15,2018-03-14,,,,,
+PS4_Assassin's Creed Odyssey,PS4,Assassin's Creed Odyssey,Ubisoft,Ubisoft Quebec,0,3180000,1180000,1400000,90000,510000,2018-10-05,2018-11-17,3.98,2085,85,"Action, RPG","PC, Xbox One, PlayStation 4, Nintendo Switch"
+PS3_Fallout: New Vegas,PS3,Fallout: New Vegas,Bethesda Softworks,Obsidian Entertainment,0,3170000,1540000,1040000,100000,490000,2010-10-19,,4.43,2584,84,"Shooter, Action, RPG","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_Resident Evil 6,PS3,Resident Evil 6,Capcom,Capcom,0,3120000,880000,970000,880000,390000,2012-10-02,,3.43,1265,67,"Shooter, Action","PC, PlayStation 4, Xbox One, Nintendo Switch, Xbox 360, PlayStation 3, Web"
+PS4_Tom Clancy's Ghost Recon Wildlands,PS4,Tom Clancy's Ghost Recon Wildlands,Ubisoft,Ubisoft Paris,0,3120000,1070000,1350000,220000,470000,2017-03-07,2018-04-01,3.57,717,72,"Shooter, Massively Multiplayer, Action","PC, Xbox One, PlayStation 4"
+PS3_The Elder Scrolls IV: Oblivion,PS3,The Elder Scrolls IV: Oblivion,Bethesda Softworks,4J Studios,0,3120000,1690000,860000,140000,440000,2007-03-20,,4.33,950,94,"Indie, Adventure, RPG","PC, Xbox One, Xbox 360, PlayStation 3"
+PS4_Bloodborne,PS4,Bloodborne,Sony Computer Entertainment,From Software,7650000,3110000,1300000,1050000,280000,480000,2015-03-24,2018-04-10,4.41,2439,92,"Action, RPG",PlayStation 4
+PS4_Metal Gear Solid V: The Phantom Pain,PS4,Metal Gear Solid V: The Phantom Pain,Konami Digital Entertainment,Kojima Productions,0,3040000,970000,1150000,500000,420000,2015-09-01,2018-05-04,4.16,2514,91,"Shooter, Action","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS4_Killzone: Shadow Fall,PS4,Killzone: Shadow Fall,Sony Computer Entertainment,Guerrilla Games,2100000,3020000,890000,1580000,80000,470000,2013-11-15,2018-04-14,,,,,
+PS4_inFAMOUS: Second Son,PS4,inFAMOUS: Second Son,Sony Computer Entertainment,Sucker Punch,5300000,3010000,1350000,1090000,70000,500000,2014-03-21,2018-11-02,,,,,
+PS3_Battlefield: Bad Company 2,PS3,Battlefield: Bad Company 2,Electronic Arts,EA Digital Illusions CE,0,2960000,1330000,1110000,80000,440000,2010-03-02,,4.13,912,87,"Shooter, Action","PC, Xbox One, Xbox 360, PlayStation 3"
+PS4_Doom (2016),PS4,Doom (2016),Bethesda Softworks,id Software,0,2920000,930000,1480000,40000,460000,2016-05-13,,4.38,3589,85,"Shooter, Action","PC, Xbox One, PlayStation 4, Nintendo Switch"
+PS3_Mortal Kombat (2011),PS3,Mortal Kombat (2011),Warner Bros. Interactive Entertainment,NetherRealm Studios,0,2900000,1980000,540000,0,380000,2011-04-19,,4.32,34,85,Fighting,"Xbox 360, PlayStation 3"
+PS4_Mafia III,PS4,Mafia III,2K Games,Hangar 13,0,2870000,720000,1670000,40000,440000,2016-10-07,2018-04-02,3.14,1359,62,"Adventure, Action","PC, Xbox One, PlayStation 4, macOS"
+PS3_Assassin's Creed: Brotherhood,PS3,Assassin's Creed: Brotherhood,Ubisoft,Ubisoft Montreal,0,2850000,1870000,570000,110000,300000,2010-11-16,,,,,,
+PS4_Diablo III: Ultimate Evil Edition,PS4,Diablo III: Ultimate Evil Edition,Blizzard Entertainment,Blizzard Entertainment,0,2820000,830000,1480000,80000,440000,2014-08-19,2019-03-25,4.05,20,88,"Action, RPG","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_Medal of Honor,PS3,Medal of Honor,Electronic Arts,EA Los Angeles,0,2820000,1280000,1040000,70000,430000,2010-10-12,,3.28,706,72,Shooter,"PC, Xbox 360, PlayStation 3"
+PS3_Killzone 3,PS3,Killzone 3,Sony Computer Entertainment,Guerrilla Games,0,2810000,1460000,870000,90000,380000,2011-02-22,,3.94,206,,"Shooter, Action",PlayStation 3
+PS3_Need for Speed: Hot Pursuit,PS3,Need for Speed: Hot Pursuit,Electronic Arts,Criterion Games,0,2810000,1050000,1240000,30000,490000,2010-11-16,,3.86,772,86,"Racing, Arcade","PC, Nintendo Switch, iOS, Android, Xbox 360, PlayStation 3, Wii"
+PS3_Need for Speed: Most Wanted (2012),PS3,Need for Speed: Most Wanted (2012),Electronic Arts,Criterion Games,0,2740000,710000,1520000,60000,450000,2012-10-30,,,,,,
+PS4_Far Cry: Primal,PS4,Far Cry: Primal,Ubisoft,Ubisoft Montreal,0,2730000,630000,1610000,70000,410000,2016-02-23,2018-04-03,,,,,
+PS4_Need for Speed (2015),PS4,Need for Speed (2015),Electronic Arts,Ghost Games,0,2720000,590000,1660000,60000,410000,2015-11-03,2018-04-03,,,,,
+PS3_Madden NFL 13,PS3,Madden NFL 13,EA Sports,EA Tiburon,0,2710000,2120000,240000,0,360000,2012-08-28,,2.66,41,,Sports,"Xbox 360, PlayStation 3, Wii"
+PS3_Final Fantasy XIII-2,PS3,Final Fantasy XIII-2,Square Enix,Square Enix,0,2660000,780000,750000,890000,230000,2012-01-31,,3.55,299,,RPG,"PC, Android, Xbox 360, PlayStation 3"
+PS3_Need for Speed: Shift,PS3,Need for Speed: Shift,Electronic Arts,Slightly Mad Studios,0,2650000,690000,1400000,40000,520000,2009-09-15,,3.56,406,83,Racing,"PC, Android, Xbox 360, PlayStation 3, PSP"
+PS3_NBA 2K13,PS3,NBA 2K13,2K Sports,Visual Concepts,0,2630000,1740000,460000,50000,390000,2012-10-02,,3.63,62,83,Sports,"PC, Xbox 360, PlayStation 3, PS Vita, PSP, Wii U, Wii"
+PS4_NBA 2K19,PS4,NBA 2K19,2K Sports,Visual Concepts,0,2630000,1690000,440000,30000,470000,2018-09-11,2018-09-26,3.3,202,81,"Action, Simulation, Sports","PC, Xbox One, PlayStation 4, Nintendo Switch, iOS, Android"
+PS4_Madden NFL 18,PS4,Madden NFL 18,EA Sports,EA Tiburon,0,2620000,1730000,420000,0,470000,2017-08-25,2018-04-03,3.28,81,83,Sports,"Xbox One, PlayStation 4"
+PS3_FIFA Soccer 09,PS3,FIFA Soccer 09,Electronic Arts,EA Canada,0,2590000,490000,1630000,40000,430000,2008-10-14,,,,,,
+PS3_FIFA 16,PS3,FIFA 16,EA Sports,EA Canada,0,2550000,430000,1680000,50000,380000,2015-09-22,,,,,,
+PS3_Tomb Raider (2013),PS3,Tomb Raider (2013),Square Enix,Crystal Dynamics,0,2510000,600000,1450000,80000,380000,2013-03-05,,4.06,4046,86,Action,"PC, Xbox One, PlayStation 4, macOS, Xbox 360, PlayStation 3"
+PS3_Midnight Club: Los Angeles,PS3,Midnight Club: Los Angeles,Rockstar Games,Rockstar San Diego,0,2500000,1590000,540000,50000,330000,2008-10-20,,3.84,178,82,"Racing, Arcade","Xbox 360, PlayStation 3, PSP"
+PS4_NBA 2K15,PS4,NBA 2K15,2K Sports,Visual Concepts,0,2490000,1490000,550000,10000,440000,2014-10-07,2018-01-04,3.43,111,80,Sports,"PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_Saints Row: The Third,PS3,Saints Row: The Third,THQ,Volition Inc.,0,2480000,860000,1060000,180000,370000,2011-11-15,,3.95,2061,84,"Adventure, Action","PC, Xbox One, Linux, Xbox 360, PlayStation 3"
+PS4_Dying Light,PS4,Dying Light,Warner Bros. Interactive,Techland,0,2450000,1180000,740000,130000,400000,2015-01-27,2018-05-04,4.1,1389,74,"Adventure, Action, RPG","PC, Xbox One, PlayStation 4, Nintendo Switch"
+PS4_Dark Souls III,PS4,Dark Souls III,Namco Bandai Games,From Software,3910000,2420000,1000000,630000,440000,340000,2016-04-12,2018-04-23,4.4,2740,89,"Action, RPG","PC, Xbox One, PlayStation 4"
+PS3_Pro Evolution Soccer 2011,PS3,Pro Evolution Soccer 2011,Konami,Konami,0,2410000,290000,1180000,540000,410000,2010-10-05,,3.77,74,,Sports,"PC, Nintendo 3DS, Xbox 360, PlayStation 3, PlayStation 2"
+PS3_Madden NFL 11,PS3,Madden NFL 11,EA Sports,EA Tiburon,0,2400000,2050000,150000,0,200000,2010-08-10,,2.98,39,,"Simulation, Sports","Xbox 360, PlayStation 3, PlayStation 2, PSP, Wii"
+PS3_Batman: Arkham Origins,PS3,Batman: Arkham Origins,Warner Bros. Interactive Entertainment,Warner Bros. Interactive Entertainment,0,2400000,1080000,880000,40000,400000,2013-10-25,,3.95,1576,74,Action,"PC, Android, Xbox 360, PlayStation 3"
+PS4_Ratchet & Clank (2016),PS4,Ratchet & Clank (2016),Sony Interactive Entertainment,Insomniac Games,7060000,2380000,970000,970000,60000,390000,2016-04-12,2018-04-25,,,,,
+PS4_Uncharted: The Lost Legacy,PS4,Uncharted: The Lost Legacy,Sony Interactive Entertainment,Naughty Dog,5340000,2370000,580000,1380000,40000,360000,2017-08-22,,4.27,1260,85,"Adventure, Action","PlayStation 5, PlayStation 4"
+PS4_Driveclub,PS4,Driveclub,Sony Computer Entertainment,Evolution Studios,4970000,2370000,370000,1630000,20000,360000,2014-10-07,2018-09-25,3.51,443,71,Racing,PlayStation 4
+PS3_Madden NFL 10,PS3,Madden NFL 10,EA Sports,EA Tiburon,0,2370000,2030000,130000,0,210000,2009-08-14,,2.63,38,,Sports,"Xbox 360, PlayStation 3, PlayStation 2, Wii"
+PS3_Sonic's Ultimate Genesis Collection,PS3,Sonic's Ultimate Genesis Collection,Sega,Backbone Entertainment,0,2360000,1390000,640000,0,330000,2009-02-10,,3.86,20,80,"Casual, Platformer, Adventure","Xbox 360, PlayStation 3"
+PS4_Dragon Age: Inquisition,PS4,Dragon Age: Inquisition,Electronic Arts,BioWare Edmonton,0,2340000,1070000,800000,80000,380000,2014-11-18,2019-01-05,3.8,1552,86,"Strategy, Action, RPG","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_LEGO Star Wars: The Complete Saga,PS3,LEGO Star Wars: The Complete Saga,LucasArts,Traveller's Tales,0,2310000,1020000,930000,0,360000,2007-11-06,,,,,,
+PS3_Dead Island,PS3,Dead Island,Deep Silver,Techland,0,2290000,1080000,740000,150000,320000,2011-09-06,,3.48,1356,74,"Shooter, Action, RPG","PC, Xbox 360, PlayStation 3"
+PS3_Pro Evolution Soccer 2010,PS3,Pro Evolution Soccer 2010,Konami,Konami,0,2280000,300000,1270000,460000,260000,2009-11-03,,3.8,100,,Sports,"PC, Xbox 360, PlayStation 3, PlayStation 2, Wii"
+PS3_Borderlands 2,PS3,Borderlands 2,2K Games,Gearbox Software,0,2270000,1060000,750000,100000,360000,2012-09-18,,4.02,3281,89,"Shooter, Action, RPG","PC, Android, macOS, Linux, Xbox 360, PlayStation 3, PS Vita"
+PS3_Madden NFL 12,PS3,Madden NFL 12,EA Sports,EA Tiburon,0,2270000,1930000,150000,0,180000,2011-08-30,,2.79,34,76,Sports,"Xbox 360, PlayStation 3, Wii"
+PS4_No Man's Sky,PS4,No Man's Sky,Hello Games,Hello Games,0,2260000,890000,970000,40000,370000,2016-08-09,2018-04-04,3.71,1565,75,"Adventure, Action, RPG, Simulation, Indie, Massively Multiplayer","PC, PlayStation 5, Xbox One, PlayStation 4, Nintendo Switch"
+PS3_Guitar Hero III: Legends of Rock,PS3,Guitar Hero III: Legends of Rock,RedOctane,Neversoft,0,2250000,1400000,530000,20000,300000,2007-10-28,,4.4,237,82,Arcade,"PC, macOS, Xbox 360, PlayStation 3, PlayStation 2, Wii"
+PS4_Madden NFL 15,PS4,Madden NFL 15,EA Sports,EA Tiburon,0,2250000,1580000,250000,0,410000,2014-08-26,2018-01-04,2.86,65,80,Sports,"Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_NBA 2K14,PS3,NBA 2K14,2K Sports,Visual Concepts,0,2220000,1450000,340000,40000,390000,2013-10-01,,3.31,156,80,Sports,"PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS4_Battlefield V,PS4,Battlefield V,Electronic Arts,EA DICE,0,2220000,800000,930000,160000,340000,2018-11-20,2018-12-19,3.51,1003,77,"Massively Multiplayer, Shooter, Adventure, Action","PC, Xbox One, PlayStation 4"
+PS3_Star Wars: The Force Unleashed,PS3,Star Wars: The Force Unleashed,LucasArts,LucasArts,0,2220000,1010000,860000,0,350000,2008-09-16,,3.87,466,69,"Adventure, Action","Nintendo Switch, iOS, Nintendo DS, Xbox 360, PlayStation 3, PlayStation 2, PSP, Wii"
+PS4_Madden NFL 19,PS4,Madden NFL 19,EA Sports,EA Tiburon,0,2210000,1630000,180000,0,410000,2018-08-10,2018-02-27,3.19,73,80,"Action, Simulation, Sports","PC, Xbox One, PlayStation 4"
+PS3_Pro Evolution Soccer 2012,PS3,Pro Evolution Soccer 2012,Konami,Konami,0,2190000,340000,970000,550000,320000,2011-09-27,,3.73,77,,Sports,"PC, Xbox 360, PlayStation 3, PlayStation 2, PSP"
+PS4_Need for Speed: Payback,PS4,Need for Speed: Payback,Electronic Arts,Ghost Games,0,2180000,620000,1180000,40000,340000,2017-11-10,2018-04-04,,,,,
+PS4_Destiny: The Taken King,PS4,Destiny: The Taken King,Activision,Bungie,0,2180000,970000,800000,50000,360000,2015-09-15,2018-04-20,4.09,10,88,"Shooter, Action, RPG","Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS4_Need for Speed Rivals,PS4,Need for Speed Rivals,Electronic Arts,Ghost Games,0,2170000,750000,1040000,30000,350000,2013-11-15,2018-01-16,3.15,684,77,"Racing, Arcade","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS4_Spyro Reignited Trilogy,PS4,Spyro Reignited Trilogy,Activision,Toys for Bob,0,2170000,750000,1070000,0,350000,2018-11-13,2018-04-08,4.13,537,80,"Adventure, Action","PC, Xbox One, PlayStation 4, Nintendo Switch"
+PS4_PlayStation VR Worlds,PS4,PlayStation VR Worlds,Sony Interactive Entertainment,SIE London Studio,0,2160000,360000,1400000,90000,320000,2016-10-13,2018-04-06,3.43,190,,Action,PlayStation 4
+PS4_Battlefield: Hardline,PS4,Battlefield: Hardline,Electronic Arts,EA DICE,0,2150000,720000,970000,140000,330000,2015-03-17,2018-04-11,,,,,
+PS3_NBA 2K12,PS3,NBA 2K12,2K Sports,Visual Concepts,0,2130000,1620000,270000,50000,180000,2011-10-04,,3.5,72,84,Sports,"PC, Xbox 360, PlayStation 3, PlayStation 2, Wii"
+PS3_Borderlands,PS3,Borderlands,2K Games,Gearbox Software,0,2120000,1220000,610000,0,290000,2009-10-20,,3.82,2107,81,"Shooter, Action, RPG","PC, Xbox 360, PlayStation 3"
+PS3_PES 2009: Pro Evolution Soccer,PS3,PES 2009: Pro Evolution Soccer,Konami,Konami,0,2110000,110000,1340000,400000,260000,2008-11-11,,,,,,
+PS3_Grand Theft Auto: Episodes from Liberty City,PS3,Grand Theft Auto: Episodes from Liberty City,Rockstar Games,Rockstar North,0,2090000,620000,990000,130000,340000,2010-04-13,,4.11,609,,Action,"PC, Xbox 360, PlayStation 3"
+PS4_Rise of the Tomb Raider,PS4,Rise of the Tomb Raider,Square Enix,Crystal Dynamics,0,2070000,610000,1080000,50000,320000,2016-10-11,2018-04-11,4.04,2769,86,Action,"PC, Xbox One, PlayStation 4, macOS"
+PS3_Need for Speed: Undercover,PS3,Need for Speed: Undercover,Electronic Arts,EA Vancouver,0,2060000,630000,1010000,50000,380000,2008-11-17,,,,,,
+PS3_Hitman: Absolution,PS3,Hitman: Absolution,Square Enix,IO Interactive,0,2060000,590000,1080000,70000,320000,2012-11-20,,3.76,1637,79,"Shooter, Action","PC, Xbox One, PlayStation 4, macOS, Xbox 360, PlayStation 3"
+PS4_LittleBigPlanet 3,PS4,LittleBigPlanet 3,Sony Computer Entertainment,Sumo Digital,5540000,2060000,780000,930000,10000,340000,2014-11-18,2018-04-03,3.51,719,79,"Platformer, Adventure, Puzzle","PlayStation 4, PlayStation 3"
+PS4_The Elder Scrolls Online: Tamriel Unlimited,PS4,The Elder Scrolls Online: Tamriel Unlimited,Bethesda Softworks,ZeniMax Online Studios,0,2050000,740000,980000,0,330000,2015-06-09,2018-09-15,3.48,760,77,"Massively Multiplayer, Action, RPG","PC, Xbox One, PlayStation 4, macOS"
+PS3_Dark Souls,PS3,Dark Souls,Namco Bandai,From Software,0,2050000,750000,530000,540000,220000,2011-10-04,,4.34,926,89,"Action, RPG","PC, Xbox 360, PlayStation 3"
+PS3_Mortal Kombat vs DC Universe,PS3,Mortal Kombat vs DC Universe,Midway Games,Midway Amusement Games,0,2050000,1520000,290000,0,250000,2008-11-16,,,,,,
+PS3_Need for Speed: ProStreet,PS3,Need for Speed: ProStreet,Electronic Arts,EA Black Box,0,2040000,730000,910000,40000,360000,2007-11-13,,3.53,409,72,"Racing, Arcade","PC, Nintendo DS, Xbox 360, PlayStation 3, PlayStation 2, PSP, Wii"
+PS3_Madden NFL 25,PS3,Madden NFL 25,Electronic Arts,EA Tiburon,0,2040000,1620000,30000,0,380000,2013-08-27,,2.93,41,,Sports,"Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS4_Middle-Earth: Shadow of War,PS4,Middle-Earth: Shadow of War,Warner Bros. Interactive Entertainment,Monolith Productions,0,2040000,820000,840000,60000,330000,2017-10-10,2018-01-10,3.86,1372,82,"Action, RPG","PC, Xbox One, PlayStation 4, Android"
+PS4_Dragon Quest XI: Echoes of an Elusive Age,PS4,Dragon Quest XI: Echoes of an Elusive Age,Square Enix,Square Enix,0,2040000,290000,220000,1430000,100000,2018-09-04,2018-09-11,4.31,373,91,RPG,"PC, Xbox One, PlayStation 4, Nintendo Switch, Nintendo 3DS"
+PS3_Skate 3,PS3,Skate 3,EA Sports,EA Black Box,0,2030000,790000,930000,0,320000,2010-05-11,,4.16,318,80,"Arcade, Sports","Xbox One, Xbox 360, PlayStation 3"
+PS3_The Sims 3,PS3,The Sims 3,Electronic Arts,The Sims Studio,0,2030000,730000,960000,20000,310000,2010-10-26,,4.03,778,86,"Casual, Simulation","PC, iOS, Nintendo 3DS, Nintendo DS, Xbox 360, PlayStation 3"
+PS4_Rocket League,PS4,Rocket League,505 Games,Psyonix Studios,0,2020000,370000,1340000,0,310000,2016-07-05,2018-04-04,3.93,2840,86,"Racing, Indie, Sports","PC, Xbox One, PlayStation 4, Nintendo Switch, macOS, Linux"
+PS3_Need for Speed: The Run,PS3,Need for Speed: The Run,Electronic Arts,EA Black Box,0,2010000,580000,1050000,30000,350000,2011-11-15,,3.74,427,66,"Racing, Arcade","PC, Nintendo 3DS, Xbox 360, PlayStation 3, Wii"
+PS3_Dead Space,PS3,Dead Space,Electronic Arts,EA Redwood Shores,0,2000000,1050000,660000,0,290000,2008-10-13,,,,,,
+PS4_Just Cause 3,PS4,Just Cause 3,Square Enix,Avalanche Studios,0,1980000,530000,1070000,90000,300000,2015-12-01,2018-04-04,3.4,1569,74,"Shooter, Action","PC, Xbox One, PlayStation 4"
+PS4_Dishonored 2,PS4,Dishonored 2,Bethesda Softworks,Arkane Studios,0,1970000,620000,1020000,10000,310000,2016-11-10,2018-04-25,4.26,2007,86,"Action, RPG","PC, Xbox One, PlayStation 4"
+PS3_Lego Marvel Super Heroes,PS3,Lego Marvel Super Heroes,Warner Bros. Interactive Entertainment,Traveller's Tales,0,1960000,770000,850000,10000,320000,2013-10-22,,3.83,672,78,"Family, Adventure, Action","PC, PlayStation 4, Xbox One, iOS, Android, Nintendo 3DS, Nintendo DS, macOS, Xbox 360, PlayStation 3, PS Vita, Wii U"
+PS3_Call of Duty: Black Ops 3,PS3,Call of Duty: Black Ops 3,Activision,Treyarch,0,1950000,650000,920000,70000,300000,2015-11-06,,,,,,
+PS3_Burnout Paradise,PS3,Burnout Paradise,Electronic Arts,Criterion Games,0,1950000,1010000,630000,20000,280000,2008-01-22,,4.09,623,87,"Racing, Arcade","Xbox 360, PlayStation 3"
+PS3_Guitar Hero: World Tour,PS3,Guitar Hero: World Tour,Activision,Neversoft Entertainment,0,1920000,1100000,550000,0,270000,2008-10-26,,,,,,
+PS4_Lego Marvel Super Heroes,PS4,Lego Marvel Super Heroes,Warner Bros. Interactive Entertainment,Traveller's Tales,0,1910000,590000,1000000,10000,300000,2013-11-15,2018-12-01,3.83,672,78,"Family, Adventure, Action","PC, PlayStation 4, Xbox One, iOS, Android, Nintendo 3DS, Nintendo DS, macOS, Xbox 360, PlayStation 3, PS Vita, Wii U"
+PS4_Until Dawn,PS4,Until Dawn,Sony Computer Entertainment,Supermassive Games Ltd.,4040000,1900000,620000,920000,60000,300000,2015-08-25,2018-09-14,4.1,1733,79,"Adventure, Action","PlayStation 4, PlayStation 3"
+PS3_Madden NFL 09,PS3,Madden NFL 09,EA Sports,EA Tiburon,0,1890000,1560000,150000,0,180000,2008-08-12,,3,32,,Sports,"Nintendo DS, Xbox 360, PlayStation 3, PlayStation 2, PSP"
+PS4_Knack,PS4,Knack,Sony Computer Entertainment,SCE Japan Studio,1000000,1880000,450000,770000,420000,230000,2013-11-15,2018-09-17,3.11,464,54,Action,PlayStation 4
+PS3_inFAMOUS 2,PS3,inFAMOUS 2,Sony Computer Entertainment,Sucker Punch Productions,0,1870000,1050000,480000,80000,260000,2011-06-07,,4.14,535,83,"Adventure, Action",PlayStation 3
+PS3_Max Payne 3,PS3,Max Payne 3,Rockstar Games,Rockstar Vancouver,0,1860000,590000,930000,60000,270000,2012-05-15,,4.26,1922,87,"Shooter, Action","PC, macOS, Xbox 360, PlayStation 3"
+PS4_The Evil Within,PS4,The Evil Within,Bethesda Softworks,Tango Gameworks,0,1860000,560000,900000,110000,280000,2014-10-14,2018-03-13,3.97,1156,68,"Shooter, Adventure, Action","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3"
+PS3_Watch Dogs,PS3,Watch Dogs,Ubisoft,Ubisoft Montreal,0,1830000,560000,890000,100000,280000,2014-05-27,,3.6,2193,77,"Adventure, Action","PC, Xbox One, PlayStation 4, Xbox 360, PlayStation 3, Wii U"
+PS3_BioShock Infinite,PS3,BioShock Infinite,2K Games,Irrational Games,0,1820000,740000,740000,40000,300000,2013-03-26,,4.38,4134,94,"Shooter, Action","PC, Xbox One, PlayStation 4, Nintendo Switch, Linux, Xbox 360, PlayStation 3"
+PS3_NBA 2K11,PS3,NBA 2K11,2K Sports,Visual Concepts,0,1810000,1410000,210000,30000,160000,2010-10-05,,3.61,38,87,Sports,"PC, PlayStation 3, PlayStation 2, Wii"
+PS4_The Crew,PS4,The Crew,Ubisoft,Ubisoft Reflections,0,1790000,440000,1040000,30000,270000,2014-12-02,2018-01-04,3.32,469,71,"Racing, Adventure, Massively Multiplayer","PC, Xbox One, PlayStation 4, Xbox 360"
+PS3_UFC 2009 Undisputed,PS3,UFC 2009 Undisputed,THQ,Yuke's Osaka,0,1760000,1070000,450000,10000,240000,2009-05-19,,3.28,53,,"Arcade, Fighting, Sports","Xbox 360, PlayStation 3"
+PS3_Dragon's Dogma,PS3,Dragon's Dogma,Capcom,Capcom,0,1760000,410000,480000,720000,160000,2012-05-22,,4,38,,"Action, RPG","Xbox 360, PlayStation 3"
+PS3_FIFA Soccer 08,PS3,FIFA Soccer 08,EA Sports,EA Canada,0,1750000,350000,1070000,20000,310000,2007-10-09,,,,,,
+PS4_For Honor,PS4,For Honor,Ubisoft,Ubisoft Montreal,0,1750000,730000,660000,70000,280000,2017-02-14,2018-01-09,3.3,1675,76,"Massively Multiplayer, Action","PC, Xbox One, PlayStation 4"
+PS3_Just Cause 2,PS3,Just Cause 2,Square Enix,Avalanche Studios,0,1750000,450000,920000,60000,320000,2010-03-23,,3.62,1360,84,"Shooter, Action","PC, Xbox One, Xbox 360, PlayStation 3"
+PS4_Shadow of the Tomb Raider,PS4,Shadow of the Tomb Raider,Square Enix,Eidos Montreal,0,1740000,590000,820000,60000,270000,2018-09-14,2018-09-12,3.91,1635,78,"Adventure, Action","PC, Xbox One, PlayStation 4, macOS, Linux"
